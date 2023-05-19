@@ -28,3 +28,12 @@ has many: items
 belongs to: user
 
 `Shopping List`
+
+`Reviews`
+
+| **column name** 	| **data type** 	| **details** 	|
+|-----------------	|---------------	|-------------	|
+| `id`            	| bigint        	| not null    	|
+| `user_id`       	| bigint        	| not null    	|
+| `body`          	| text          	| not null    	|
+| `date`          	| datetime      	| not null    	|
