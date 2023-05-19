@@ -19,13 +19,13 @@
    * Users can checkout
 
 5. Reviews/Ratings
-  * Logged-in users can review/rate products, but cannot review/rate their own listing
-  * Users can delete a review/rating they left, but cannot delete other users
+   * Logged-in users can review/rate products, but cannot review/rate their own listing
+   * Users can delete a review/rating they left, but cannot delete other users
 
 6. Search
-  * Logged-in users can search for products
-  * Error message will appear if no products are found that match the search
+   * Logged-in users can search for products
+   * Error message will appear if no products are found that match the search
 
 7. Categories (Bonus)
-  * Search can be divided into categories
-  * Users can refine search by selecting categories
+   * Search can be divided into categories
+   * Users can refine search by selecting categories
