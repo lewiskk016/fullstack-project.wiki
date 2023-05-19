@@ -12,4 +12,19 @@ The schema for this project is as follows:
 | `created at`      	| datetime      	| not null                	|
 | `updated at`      	| datetime      	| not null                	|
 
+has many: items
 
+
+`Items`
+
+| **column name** 	| **data type** 	| **details** 	|
+|-----------------	|---------------	|-------------	|
+| `id`            	| bigint        	| not null    	|
+| `name`          	| string        	| not null    	|
+| `price`         	| bigint        	| not null    	|
+| `reviews`       	| text          	| indexed     	|
+| `ratings`       	|               	|             	|
+
+belongs to: user
+
+`Shopping List`
