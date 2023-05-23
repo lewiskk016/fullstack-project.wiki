@@ -16,17 +16,17 @@
    * `PATCH /api/items`
    * `DELETE /api/items`
 
-`Shopping Cart`
-   * `GET /api/`
-   * `POST /api/`
-   * `PATCH /api/`
-   * `DELETE /api/`
+`Shopping_Cart`
+   * `GET /api/shopping_cart`
+   * `POST /api/shopping_cart`
+   * `PATCH /api/shopping_cart`
+   * `DELETE /api/shopping_cart`
 
 `Reviews`
-   * `GET /api/`
-   * `POST /api/`
-   * `PATCH /api/`
-   * `DELETE /api/`
+   * `GET /api/reviews`
+   * `POST /api/reviews`
+   * `PATCH /api/reviews`
+   * `DELETE /api/reviews`
 
 `Ratings`
    
