@@ -5,14 +5,14 @@ The schema for this project is as follows:
 | **column name**   	| **data type** 	| **details**             	|
 |-------------------	|---------------	|-------------------------	|
 | `id`              	| bigint        	| not null, primary key   	|
-| `username`        	| string        	| index, unique, not null 	|
 | `email`           	| string        	| index, unique, not null 	|
 | `password digest` 	| bigint        	| index, not null         	|
 | `session token`   	| bigint        	| index, not null         	|
 | `created at`      	| datetime      	| not null                	|
 | `updated at`      	| datetime      	| not null                	|
 
-has many: items
+has many: items, reviews
+has one: shopping list
 
 
 `Items`
@@ -23,11 +23,20 @@ has many: items
 | `name`          	| string        	| not null    	|
 | `price`         	| bigint        	| not null    	|
 | `reviews`       	| text          	| indexed     	|
-| `ratings`       	|               	|             	|
+| `ratings`       	|                	|             	|
 
 belongs to: user
 
 `Shopping List`
+
+| **column name** 	| **data type** 	| **details** 	|
+|-----------------	|---------------	|-------------	|
+| `id`            	| bigint        	| not null    	|
+| `user_id`       	| bigint        	| not null    	|
+| `item_id`          	| bigint          	| not null    	|
+| `amount`          	| bigint         	| not null    	|
+
+belongs to: user
 
 `Reviews`
 
@@ -35,5 +44,7 @@ belongs to: user
 |-----------------	|---------------	|-------------	|
 | `id`            	| bigint        	| not null    	|
 | `user_id`       	| bigint        	| not null    	|
-| `body`          	| text          	| not null    	|
+| `item_id`          	| bigint          	| not null    	|
 | `date`          	| datetime      	| not null    	|
+| `body`          	| text          	| not null    	|
+| `rating`          	|                	| not null    	|
