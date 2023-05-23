@@ -1,2 +1,5 @@
 * `/` 
     * `Splash`
+* `/signup`
+* `/login`
+* `/logout`
