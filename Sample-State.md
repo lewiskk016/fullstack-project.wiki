@@ -1,3 +1,4 @@
+```js
 {
  entities: {
     items: {
@@ -6,3 +7,5 @@
         price: 100,
         user_id: 4,
       },
+
+```
