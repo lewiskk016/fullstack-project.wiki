@@ -3,3 +3,4 @@
 * `/signup`
 * `/login`
 * `/feed`
+* `/shopping cart`
