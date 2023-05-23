@@ -1,7 +1,7 @@
 **API Endpoints**
 
 `Users`
-   * `GET`
+   * `GET /api/users`
    * `POST`
 
 `Session`
