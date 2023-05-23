@@ -1,31 +1,31 @@
 **API Endpoints**
 
 `Users`
-   * `GET /api/users`
-   * `POST`
+   * `GET /api/users` -gets user information
+   * `POST /api/users` -signup
 
 `Session`
-   * `GET`
-   * `POST`
-   * `DELETE`
+   * `GET /api/`
+   * `POST /api/`
+   * `DELETE /api/`
 
 `Items`
-   * `GET`
-   * `POST`
-   * `PATCH`
-   * `DELETE`
+   * `GET /api/`
+   * `POST /api/`
+   * `PATCH /api/`
+   * `DELETE /api/`
 
 `Shopping Cart`
-   * `GET`
-   * `POST`
-   * `PATCH`
-   * `DELETE`
+   * `GET /api/`
+   * `POST /api/`
+   * `PATCH /api/`
+   * `DELETE /api/`
 
 `Reviews`
-   * `GET`
-   * `POST`
-   * `PATCH`
-   * `DELETE`
+   * `GET /api/`
+   * `POST /api/`
+   * `PATCH /api/`
+   * `DELETE /api/`
 
 `Ratings`
    
