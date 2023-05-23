@@ -13,6 +13,9 @@
 * [Backend Routes](https://github.com/lewiskk016/fullstack-project/wiki/Backend-Routes)
 
 
+* [Frontend Routes](https://github.com/lewiskk016/fullstack-project/wiki/Frontend-Routes)
+
+
 
 
 
