@@ -5,15 +5,16 @@
    * `POST /api/users` -signup
 
 `Session`
-   * `GET /api/`
-   * `POST /api/`
-   * `DELETE /api/`
+   * `GET /api/session`
+   * `POST /api/session`
+   * `DELETE /api/session`
 
 `Items`
-   * `GET /api/`
-   * `POST /api/`
-   * `PATCH /api/`
-   * `DELETE /api/`
+   * `GET /api/items`
+   * `GET /api/items/:id`
+   * `POST /api/items`
+   * `PATCH /api/items`
+   * `DELETE /api/items`
 
 `Shopping Cart`
    * `GET /api/`
