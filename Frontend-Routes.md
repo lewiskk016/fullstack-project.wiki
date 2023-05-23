@@ -1,1 +1,1 @@
-FrontendRoutes
+`splash`
