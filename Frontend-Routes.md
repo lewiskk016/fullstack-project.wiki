@@ -2,4 +2,4 @@
     * `Splash`
 * `/signup`
 * `/login`
-* `/logout`
+* `/feed`
