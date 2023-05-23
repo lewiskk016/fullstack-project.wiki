@@ -16,8 +16,16 @@
    * `DELETE`
 
 `Shopping Cart`
+   * `GET`
+   * `POST`
+   * `PATCH`
+   * `DELETE`
 
 `Reviews`
+   * `GET`
+   * `POST`
+   * `PATCH`
+   * `DELETE`
 
 `Ratings`
    
