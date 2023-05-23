@@ -17,13 +17,14 @@ has one: shopping list
 
 `Items`
 
-| **column name** 	| **data type** 	| **details** 	|
-|-----------------	|---------------	|-------------	|
-| `id`            	| bigint        	| not null    	|
-| `name`          	| string        	| not null    	|
-| `price`         	| bigint        	| not null    	|
-| `reviews`       	| text          	| indexed     	|
-| `ratings`       	|                	|             	|
+| **column name** 	| **data type** 	| **details** 	        |
+|-----------------	|---------------	|-----------------	|
+| `id`            	| bigint        	| not null    	        |
+| `name`          	| string        	| not null    	        |
+| `user_id`         	| bigint        	| index, not null    	|
+| `price`         	| bigint        	| not null    	        |
+| `reviews`       	| text          	| indexed     	        |
+| `ratings`       	|                	|             	        |
 
 belongs to: user
 
