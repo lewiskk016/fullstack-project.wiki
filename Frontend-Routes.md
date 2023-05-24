@@ -1,6 +1,12 @@
 * `/` 
     * `Splash`
 * `/signup`
+    * `SessionForm`
 * `/login`
+    * `SessionForm`
 * `/feed`
-* `/shopping cart`
+    * `ItemsIndex
+* `/shoppingcart`
+    * `UsersItemsIndex`
+* `/review`
+    * `ReviewForm`
