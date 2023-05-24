@@ -11,7 +11,7 @@
 
 `Items`
    * `GET /api/items` - show items
-   * `GET /api/items/:id` - show a listing
+   * `GET /api/items/:id` - show a specific item
    * `POST /api/items` - create a listing
    * `PATCH /api/items` - edit an item
    * `DELETE /api/items` - delete an item
