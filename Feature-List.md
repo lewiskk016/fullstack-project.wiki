@@ -8,8 +8,8 @@
    * Users can login, logout, and delete their account
    * Guests can login
 
-3. Product Listings (2 days)
-   * Products will be displayed but only logged-in users can interact with the product listings
+3. Items Listings (2 days)
+   * Items will be displayed but only logged-in users can interact with the product listings
    * Logged-in users can list products 
    * Logged-in users can de-list products, but only if the listed products were posted by user 
 
