@@ -1,6 +1,8 @@
 * `/` 
     * `Splash`
     * `Home`
+* `/users/:userId`
+    * `UserPage`
 * `/signup`
     * `SessionForm`
 * `/login`
