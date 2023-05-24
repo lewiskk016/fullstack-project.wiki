@@ -49,4 +49,3 @@ belongs to: user
 | `item_id`          	| bigint          	| not null    	|
 | `date`          	| datetime      	| not null    	|
 | `body`          	| text          	| not null    	|
-| `rating`          	|                	| not null    	|
