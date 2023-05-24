@@ -1,6 +1,6 @@
 (Amazon clone) is a application that gives users the ability to purchase and sell a wide array of items
 
-**1. Hosting **
+**1. Hosting**
    * Application will be hosted on Render
 
 **2. Account signup, login, logout, guest login (2 days)**
