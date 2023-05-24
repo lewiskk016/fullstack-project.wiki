@@ -6,7 +6,7 @@
 * `/login`
     * `SessionForm`
 * `/feed`
-    * `ItemsIndex
+    * `ItemsIndex`
     * `ReviewIndex`
 * `/shoppingcart`
     * `UsersItemsIndex`
