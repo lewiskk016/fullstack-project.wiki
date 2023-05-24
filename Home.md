@@ -1,4 +1,5 @@
-
+Welcome! Thank you for visiting this Amazon clone! 
+[Placeholder Link]https://github.com/lewiskk016/fullstack-project/
 
 
 * [Features List](https://github.com/lewiskk016/fullstack-project/wiki/Feature-List)
