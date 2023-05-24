@@ -28,5 +28,4 @@
    * `PATCH /api/reviews/:id` - edit a review
    * `DELETE /api/reviews/:id` - delete a review
 
-`Ratings`
    
