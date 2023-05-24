@@ -36,12 +36,12 @@
            itemId: 4,
            reviewID: 2
         }
-      2: {
+        2: {
            id: 2,
            userId: 5,
            itemId: 2,
            reviewID: 4
-      }
+        }
       },
       reviews: {
       1: {
@@ -58,7 +58,7 @@
          date: 05/20/2023,
          body: "This product is really bad"
        }
-      }
+      };
            
     errors: {
     login: ['Incorrect login information, please try again']
