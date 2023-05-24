@@ -6,7 +6,7 @@
            id: 1
            email: 'abc@abc.com
            name: "Alex"
-        },
+        }
     },
     items: {
         1: {
