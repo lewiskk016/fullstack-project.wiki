@@ -1,7 +1,7 @@
 **API Endpoints**
 
 `Users`
-   * `GET /api/users` - gets user information page
+   * `GET /api/users/:id` - gets user information page
    * `POST /api/users` - signup
 
 `Session`
@@ -17,16 +17,16 @@
    * `DELETE /api/items` - delete an item
 
 `Shopping_Cart`
-   * `GET /api/shopping_cart` - retrieve shopping cart
+   * `GET /api/users/shopping_cart` - retrieve shopping cart
    * `POST /api/shopping_cart` - create a shopping cart
-   * `PATCH /api/shopping_cart` - edit a shopping cart
-   * `DELETE /api/shopping_cart` - delete a shopping cart
+   * `PATCH /api/shopping_cart/:id` - edit a shopping cart
+   * `DELETE /api/shopping_cart/:id` - delete a shopping cart
 
 `Reviews`
-   * `GET /api/reviews` - show reviews
-   * `POST /api/reviews` - create reviews
-   * `PATCH /api/reviews` - edit a review
-   * `DELETE /api/reviews` - delete a review
+   * `GET /api/reviews/:id` - show a review
+   * `POST /api/reviews/:id` - create reviews
+   * `PATCH /api/reviews/:id` - edit a review
+   * `DELETE /api/reviews/:id` - delete a review
 
 `Ratings`
    
