@@ -18,9 +18,9 @@
    * Users can delete items from their shopping cart
    * Users can checkout
 
-5. Reviews/Ratings (2 days)
+5. Reviews (2 days)
    * Logged-in users can review/rate products, but cannot review/rate their own listing
-   * Users can delete a review/rating they left, but cannot delete other users
+   * Users can delete a review they left, but cannot delete other users
 
 6. Search (2 days)
    * Logged-in users can search for products
