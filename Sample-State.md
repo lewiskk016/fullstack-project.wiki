@@ -4,12 +4,12 @@
     users: {
         1: {
            id: 1,
-           email: 'abc@abc.com,
+           email: 'abc@abc.com',
            name: "Alex"
         }
         2: {
            id: 2,
-           email: 'zyx@zyx.com,
+           email: 'zyx@zyx.com',
            name: "Zack"
         }
     },
