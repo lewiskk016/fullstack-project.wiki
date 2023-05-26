@@ -1,6 +1,6 @@
 The schema for this project is as follows:
 
-`**users**`
+**users**
 
 | `column_name`   	| `data_type`	        |  `details`             	|
 |-------------------	|---------------	|-------------------------	|
@@ -16,7 +16,7 @@ has many: items, reviews
 has one: shopping list
 
 
-`**items**`
+**items**
 
 | `column_name` 	| `data_type`	        | `details`             |
 |-----------------	|---------------	|-----------------	|
@@ -29,7 +29,7 @@ has one: shopping list
 
 belongs to: user
 
-`**shopping list**`
+**shopping list**
 
 | `column_name` 	| `data_type` 	        | `details` 	        |
 |-----------------	|---------------	|-------------          |
@@ -40,7 +40,7 @@ belongs to: user
 
 belongs to: user
 
-`**reviews**`
+**reviews**
 
 | `column_name` 	| `data_type` 	        | `details` 	        |
 |-----------------	|---------------	|-------------	        |
