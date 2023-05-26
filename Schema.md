@@ -2,7 +2,7 @@ The schema for this project is as follows:
 
 `**users**`
 
-| `**column_name**`   	| `**data_type**`	| `**details**`             	|
+| `column_name`   	| `data_type`	        |  `details`             	|
 |-------------------	|---------------	|-------------------------	|
 | `id`              	| bigint        	| not null, primary key   	|
 | `email`           	| string        	| index, unique, not null 	|
@@ -18,7 +18,7 @@ has one: shopping list
 
 `**items**`
 
-| `**column_name**` 	| `**data_type**`	| `**details**`         |
+| `column_name` 	| `**data_type`	        | `details`             |
 |-----------------	|---------------	|-----------------	|
 | `id`            	| bigint        	| not null    	        |
 | `name`          	| string        	| not null    	        |
@@ -31,7 +31,7 @@ belongs to: user
 
 `**shopping list**`
 
-| `**column_name**` 	| `**data_type**` 	| `**details**` 	|
+| `column_name` 	| `data_type` 	        | `details` 	        |
 |-----------------	|---------------	|-------------          |
 | `id`            	| bigint        	| not null    	        |
 | `user_id`       	| bigint        	| not null    	        |
