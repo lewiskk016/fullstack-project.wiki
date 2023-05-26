@@ -1,6 +1,6 @@
 The schema for this project is as follows:
 
-`Users`
+`**users**`
 
 | **column name**   	| **data type** 	| **details**             	|
 |-------------------	|---------------	|-------------------------	|
@@ -16,9 +16,9 @@ has many: items, reviews
 has one: shopping list
 
 
-`Items`
+`**items**`
 
-| **column name** 	| **data type** 	| **details** 	        |
+| `**column_name**` 	| `**data_type**`	| `**details**.         |
 |-----------------	|---------------	|-----------------	|
 | `id`            	| bigint        	| not null    	        |
 | `name`          	| string        	| not null    	        |
@@ -29,23 +29,23 @@ has one: shopping list
 
 belongs to: user
 
-`Shopping List`
+`**shopping list**`
 
-| **column name** 	| **data type** 	| **details** 	|
-|-----------------	|---------------	|-------------	|
-| `id`            	| bigint        	| not null    	|
-| `user_id`       	| bigint        	| not null    	|
-| `item_id`          	| bigint          	| not null    	|
-| `amount`          	| bigint         	| not null    	|
+| `**column_name**` 	| `**data_type**` 	| `**details**` 	|
+|-----------------	|---------------	|-------------          |
+| `id`            	| bigint        	| not null    	        |
+| `user_id`       	| bigint        	| not null    	        |
+| `item_id`          	| bigint          	| not null    	        |
+| `amount`          	| bigint         	| not null    	        |
 
 belongs to: user
 
-`Reviews`
+`**reviews**`
 
-| **column name** 	| **data type** 	| **details** 	|
-|-----------------	|---------------	|-------------	|
-| `id`            	| bigint        	| not null    	|
-| `user_id`       	| bigint        	| not null    	|
-| `item_id`          	| bigint          	| not null    	|
-| `date`          	| datetime      	| not null    	|
-| `body`          	| text          	| not null    	|
+| `**column_name**` 	| `**data_type**` 	| `**details**` 	|
+|-----------------	|---------------	|-------------	        |
+| `id`            	| bigint        	| not null    	        |
+| `user_id`       	| bigint        	| not null    	        |
+| `item_id`          	| bigint          	| not null    	        |
+| `date`          	| datetime      	| not null    	        |
+| `body`          	| text          	| not null    	        |
